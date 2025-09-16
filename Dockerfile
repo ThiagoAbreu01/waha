@@ -14,4 +14,4 @@ VOLUME ["/app/.sessions", "/app/.media"]
 EXPOSE 3000
 
 # Comando padrão do container Waha
-CMD ["node", "index.js"]
+# CMD ["node", "index.js"]
